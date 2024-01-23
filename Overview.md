@@ -11,7 +11,7 @@ This project is strategically crafted to illuminate and delve into the multiface
 ### The Entity
 Adventure Works Cycles is a large, multinational manufacturing company that produces and sells metal and composite bicycles to North American, European, and Asian commercial markets. The company is based in Bothell, Washington, and has 290 employees. In addition to bicycles, Adventure Works Cycles also sells clothing and accessories
 
-### Datasource
+# Datasource
 * Data is consist of 29 tables in CSV format residing on a [Github repo](https://github.com/AngeloParana/Public/tree/main/AdventureWorksDW2022/CSVs) . It is base on the demo dataset that the Microsoft provided. 
 
 
