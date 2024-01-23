@@ -8,35 +8,11 @@ Microsoft Fabric is an all-in-one analytics solution for enterprises that covers
 This project is strategically crafted to illuminate and delve into the multifaceted features of Fabric within the data world. By thoroughly exploring and highlighting these distinctive attributes, the project seeks to showcase the diverse capabilities and practical use cases that Fabric brings to the forefront. Through an in-depth examination of its features, the aim is to provide a nuanced understanding of how Fabric excels and contributes significantly to the dynamic landscape of the data domain.
 
 ![image](https://github.com/AngeloParana/AllAboutMSFabric/assets/116395561/2b070b3a-78d7-4a9f-b9c3-18f277b987a8)
+### The Entity
+Adventure Works Cycles is a large, multinational manufacturing company that produces and sells metal and composite bicycles to North American, European, and Asian commercial markets. The company is based in Bothell, Washington, and has 290 employees. In addition to bicycles, Adventure Works Cycles also sells clothing and accessories
 
 ### Datasource
-Data is consist of 29 tables in CSV format residing on a [Github repo](https://github.com/AngeloParana/Public/tree/main/AdventureWorksDW2022/CSVs) . It is base on the demo dataset that the Microsoft provided. 
-* DatabaseLog
-* DimAccount
-* DimCurrency
-* DimCustomer
-* DimDate
-* DimDepartmentGroup
-* DimEmployee
-* DimGeography
-* DimOrganization
-* DimProduct
-* DimProductCategory
-* DimProductSubcategory
-* DimPromotion
-* DimReseller
-* DimSalesReason
-* DimSalesTerritory
-* DimScenario
-* FactAdditionalInternationalProductDescription
-* FactCallCenter
-* FactCurrencyRate
-* FactFinance
-* FactInternetSales
-* FactInternetSalesReason
-* FactProductInventory
-* FactResellerSales
-* FactSalesQuota
-* FactSurveyResponse
-* NewFactCurrencyRate
-* ProspectiveBuyer
+* Data is consist of 29 tables in CSV format residing on a [Github repo](https://github.com/AngeloParana/Public/tree/main/AdventureWorksDW2022/CSVs) . It is base on the demo dataset that the Microsoft provided. 
+
+
+* Another data source is from Azure IOT, this is real time streaming data from Stores inventory systems. Dataset is in JSON format being feed on Fabric EventStream
